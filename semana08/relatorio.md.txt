@@ -1,0 +1,33 @@
+# Relatório – Análise da PDAD 2024 com pandas
+
+## 1. Regiões Administrativas com maiores e menores rendas
+
+As três localidades com maiores rendas médias ponderadas foram:
+
+- **5316:** R$ 8.407,57;
+- **5301:** R$ 5.666,59;
+- **5324:** R$ 5.532,68.
+
+As três localidades com menores rendas médias ponderadas foram:
+
+5325: R$ 453,62;
+
+5331: R$ 521,91;
+
+5329: R$ 561,70.
+
+Os resultados demonstram diferenças expressivas na renda média entre as localidades analisadas.
+
+## 2. Diferença entre contar linhas e somar pesos
+
+Contar linhas significa contabilizar os moradores entrevistados na pesquisa. Somar os pesos amostrais permite estimar quantas pessoas da população cada entrevistado representa.
+
+Nesta análise, foram utilizados 69.542 registros de moradores. A soma dos pesos amostrais representa uma estimativa de aproximadamente 4,26 milhões de pessoas. Portanto, a quantidade de entrevistados não corresponde diretamente ao tamanho da população representada.
+
+## 3. Limitações dos dados
+
+Diferentemente do exemplo do roteiro, foram utilizados os arquivos completos de moradores e domicílios, e não os arquivos parciais. Entretanto, a PDAD é uma pesquisa amostral, não um censo. Assim, os resultados são estimativas baseadas em pesos amostrais e estão sujeitos às limitações inerentes a pesquisas por amostragem.
+
+## 4. Explicação do groupby
+
+O `groupby` funciona como uma forma de separar os dados em grupos para realizar cálculos. Por exemplo, podemos agrupar os moradores por Região Administrativa e calcular a renda média de cada grupo. É semelhante a separar os alunos de uma escola por turma e calcular a média das notas de cada turma.
